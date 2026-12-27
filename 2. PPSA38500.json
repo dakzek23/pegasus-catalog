@@ -1,0 +1,17 @@
+{
+  "name": "Mi Catalogo Personal",
+  "description": "Catalogo personalizado para Pegasus DL",
+  "packages": [
+    {
+      "titleId": "PPSA38500",
+      "title": "PPSA38500",
+      "version": "1.00",
+      "downloadLinks": [
+        {
+          "name": "Filekeeper",
+          "url": "https://filekeeper.net/download?f=fgwgehk5y6f7xo3Indrzeji"
+        }
+      ]
+    }
+  ]
+}
